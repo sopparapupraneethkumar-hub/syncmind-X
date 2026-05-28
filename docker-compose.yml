@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: syncmind
+      POSTGRES_USER: syncmind
+      POSTGRES_PASSWORD: syncmind
+    ports:
+      - "5432:5432"
+    volumes:
+      - syncmind_pg:/var/lib/postgresql/data
+
+volumes:
+  syncmind_pg:
